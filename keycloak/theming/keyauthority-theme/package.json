@@ -10,9 +10,9 @@
   },
   "license": "MIT",
   "dependencies": {
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.2",
-    "keycloakify": "^11.15.14",
+    "keycloakify": "^11.16.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sass": "^1.108.0"
